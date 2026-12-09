@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student ID Card</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f3eef8;
+    }
+
+    /* ID selector: used for one unique element */
+    #student-card {
+        width: 320px;
+        height: 400px;
+        margin: 40px auto;
+        padding: 20px;
+        border: 3px solid #4a2c6d;
+        border-radius: 15px;
+        background-color: white;
+        text-align: center;
+    }
+
+    /* Class selectors: can be used on many elements */
+    .header {
+        background-color: #4a2c6d;
+        color: white;
+        padding: 12px;
+        border-radius: 8px;
+    }
+
+    .college-name {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .photo {
+        width: 130px;
+        height: 130px;
+        margin-top: 20px;
+        border: 4px solid #b9a3d6;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .name {
+        color: #4a2c6d;
+        margin: 15px 0 10px 0;
+    }
+
+    .label {
+        font-weight: bold;
+        color: #4a2c6d;
+    }
+</style>
+</head>
+<body>
+    <div id="student-card">
+
+    <div class="header">
+        <span class="college-name">Asmita College</span>
+    </div>
+
+    <img src="images/photo2.jpeg" alt="Student photo" class="photo">
+
+    <h2 class="name">Afreen Idrisi</h2>
+
+    <p><span class="label">Course:</span> B.Sc. Computer Science</p>
+    <p><span class="label">Roll No:</span> 9112</p>
+
+</div>
+    
+</body>
+</html>

@@ -1,0 +1,14 @@
+/* External CSS: the main design */
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgba(74, 44, 109, 0.1);
+    color: rgb(50, 50, 50);
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: bold;
+    color: rgba(74, 44, 109, 1);
+    text-decoration: underline;
+}

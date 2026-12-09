@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: linear-gradient(to bottom right, #f3eef8, #d9c8ee);
+}
+
+/* ---------- Home page ---------- */
+.welcome {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 80px 20px 40px;
+    text-align: center;
+}
+
+.welcome h1 {
+    margin-bottom: 5px;
+    font-size: 44px;
+    color: #4a2c6d;
+}
+
+.subtitle {
+    margin-top: 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #d6007a;
+}
+
+.choices {
+    margin-top: 40px;
+}
+
+.choice {
+    display: inline-block;
+    width: 300px;
+    margin: 15px;
+    padding: 30px 20px;
+    background-color: white;
+    border: 2px solid #b9a3d6;
+    border-radius: 15px;
+    color: #4a2c6d;
+    text-decoration: none;
+}
+
+.choice h2 {
+    margin: 0 0 8px 0;
+}
+
+.choice p {
+    margin: 0;
+    color: #666;
+}
+
+.choice:hover {
+    background-color: #4a2c6d;
+    color: white;
+}
+
+.choice:hover p {
+    color: #ffd1ec;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    color: #4a2c6d;
+}
+
+/* ---------- Class Tasks page ---------- */
+.breadcrumb {
+    padding: 10px 20px;
+    font-size: 14px;
+    background-color: white;
+}
+
+.breadcrumb a {
+    color: #4a2c6d;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.task-list {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+}
+
+.task-list h1 {
+    color: #4a2c6d;
+}
+
+.task-list ul {
+    padding: 0;
+    list-style: none;
+}
+
+.task-list li {
+    margin-bottom: 10px;
+}
+
+.task-list li a {
+    display: block;
+    padding: 12px 15px;
+    background-color: white;
+    border: 1px solid #b9a3d6;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #4a2c6d;
+    text-decoration: none;
+}
+
+.task-list li a:hover {
+    background-color: #4a2c6d;
+    color: white;
+}
+
+.num {
+    margin-right: 10px;
+    color: #d6007a;
+}
+
+.task-list li a:hover .num {
+    color: #ffd1ec;
+}
+
+/* ---------- Mobile screens ---------- */
+@media (max-width: 600px) {
+    .welcome h1 {
+        font-size: 32px;
+    }
+
+    .choice {
+        width: 100%;
+        margin: 10px 0;
+    }
+}

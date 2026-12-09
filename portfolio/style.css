@@ -1,0 +1,242 @@
+/* ---------- Basic setup ---------- */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f3eef8;
+}
+
+/* ---------- Breadcrumb ---------- */
+.breadcrumb {
+    padding: 10px 20px;
+    font-size: 14px;
+    background-color: white;
+}
+
+.breadcrumb a {
+    color: #4a2c6d;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Navigation: sticky positioning ---------- */
+.menu {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #4a2c6d;
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+.menu a:hover {
+    background-color: #d6007a;
+}
+
+/* ---------- Home section ---------- */
+#home {
+    background: linear-gradient(to bottom right, #4a2c6d, #8a6bb3);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+#home h1 {
+    margin: 0;
+    font-size: 42px;
+}
+
+.tagline {
+    font-size: 20px;
+    color: #ffd1ec;
+}
+
+/* ---------- Page layout: margin 0 auto ---------- */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    scroll-margin-top: 70px;
+}
+
+section h2 {
+    color: #4a2c6d;
+    border-bottom: 3px solid #b9a3d6;
+    padding-bottom: 8px;
+}
+
+/* ---------- About: float and clear ---------- */
+.profile {
+    float: left;
+    width: 160px;
+    height: 160px;
+    margin: 0 20px 10px 0;
+    border: 4px solid #b9a3d6;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.accordion {
+    clear: both;
+}
+
+details {
+    background-color: #f3eef8;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #4a2c6d;
+}
+
+/* ---------- Education table: overflow ---------- */
+.table-box {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    padding: 8px;
+    font-weight: bold;
+    color: #4a2c6d;
+}
+
+th, td {
+    border: 1px solid #b9a3d6;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #4a2c6d;
+    color: white;
+}
+
+tr:hover td {
+    background-color: #f3eef8;
+}
+
+/* ---------- Projects ---------- */
+.project {
+    display: inline-block;
+    vertical-align: top;
+    width: 47%;
+    margin: 1%;
+    padding: 15px;
+    border: 1px solid #b9a3d6;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.project:hover {
+    box-shadow: 0 4px 12px rgba(74, 44, 109, 0.3);
+}
+
+.project img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tech {
+    font-size: 14px;
+    color: #666;
+}
+
+/* ---------- Buttons ---------- */
+.button, button {
+    display: inline-block;
+    background-color: #4a2c6d;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover, button:hover {
+    background-color: #d6007a;
+}
+
+/* ---------- Contact form ---------- */
+form label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+form input, form textarea {
+    width: 100%;
+    margin-top: 5px;
+    padding: 8px;
+    border: 1px solid #b9a3d6;
+    border-radius: 5px;
+}
+
+form button {
+    margin-top: 15px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #4a2c6d;
+    color: white;
+    text-align: center;
+}
+
+/* ---------- Mobile screens ---------- */
+@media (max-width: 600px) {
+    #home h1 {
+        font-size: 30px;
+    }
+
+    .profile {
+        float: none;
+        display: block;
+        margin: 0 auto 15px auto;
+    }
+
+    .project {
+        width: 100%;
+        margin: 10px 0;
+    }
+}

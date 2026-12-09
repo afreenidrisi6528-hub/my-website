@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afreen Idrisi | Computer Science Student Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Breadcrumb trail -->
+    <div class="breadcrumb">
+        <a href="../index.html">Home</a> &gt; <span>Portfolio</span>
+    </div>
+
+    <!-- Navigation menu -->
+    <nav class="menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home section -->
+    <header id="home">
+        <h1>Afreen Idrisi</h1>
+        <p class="tagline">Second Year B.Sc. Computer Science Student</p>
+        <p>I enjoy learning new technologies and building websites.</p>
+        <h3> Welcome to my portfolio!</h3>
+    </header>
+
+    <main class="container">
+
+        <!-- About section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="images/profile.jpeg" alt="Profile photo of Afreen Idrisi" class="profile">
+            <p>
+                I am a Second Year Computer Science student at Asmita College.
+                I am confident in my ability to learn new technologies and apply
+                them to practical problems.
+            </p>
+            <p>I'm curious, creative and always interested in gaining new knowledge.<br>
+               I enjoy reading, researching different topics, drawing.
+            </p>
+            <p>
+                My goal is to become a skilled software developer who creates
+                reliable, user-friendly and intelligent digital solutions.
+            </p>
+
+            <!-- Simple accordion -->
+            <div class="accordion">
+                <details>
+                    <summary>My Hobbies</summary>
+                    <p>1.Reading & Knowledge Exploration.<br>
+                       2.Researching & Discovering New Things.<br>
+                       3.Drawing & Creative Designing.<br>
+                       4.Exploring New Ideas.<br>
+                       5.Learning About Technology & Programming.<br>
+                    </p>
+                </details>
+                <details>
+                    <summary>My Goals</summary>
+                    <p>My goal is to become a skilled software developer, strengthen my technical knowledge,<br>
+                      explore emerging technologies like AI and automation, and build meaningful real-world projects.<br>
+                      I believe in continuous learning, personal growth <br>
+                      and creating a successful future through dedication and hard work.<br>
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Education section -->
+        <section id="education">
+            <h2>Education</h2>
+            <div class="table-box">
+                <table>
+                    <caption>My Qualifications</caption>
+                    <thead>
+                        <tr>
+                            <th>Qualification</th>
+                            <th>Institution</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>B.Sc. Computer Science</td>
+                            <td>Asmita College</td>
+                            <td>Pursuing (Second Year, 4th Semester)</td>
+                        </tr>
+                        <tr>
+                            <td>Higher Secondary (12th)</td>
+                            <td>Asmita junior College</td>
+                            <td>Completed</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Skills section -->
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5 and CSS3</li>
+                <li>Python programming</li>
+                <li>Problem solving</li>
+                <li>Currently learning: JavaScript and MEAN stack development</li>
+            </ul>
+        </section>
+
+        <!-- Projects section -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="project">
+                <img src="images/project1.png" alt="Screenshot of the digital student ID card">
+                <h3>Digital Student ID Card</h3>
+                <p>A student ID card designed with HTML and CSS, using the box model, classes and IDs.</p>
+                <p class="tech">Built with: HTML5, CSS3</p>
+                <a href="../tasks/task08.html" class="button">View Project</a>
+            </div>
+
+            <div class="project">
+                <img src="images/project2.png" alt="Screenshot of the navigation and styled content page">
+                <h3>Navigation and Styled Page</h3>
+                <p>A navigation menu with link states, a gradient background, styled lists and generated content.</p>
+                <p class="tech">Built with: HTML5, CSS3</p>
+                <a href="../tasks/task09.html" class="button">View Project</a>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <form>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Afreen Idrisi. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
